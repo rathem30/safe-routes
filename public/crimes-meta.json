@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T18:34:26.492Z",
+  "updated": "2026-12-07T23:38:11.736Z",
   "halfLifeDays": 365,
   "windowDays": 730,
   "sources": {
     "cpd": {
       "name": "Columbus Division of Police",
-      "count": 63135,
-      "newest": "2026-12-03"
+      "count": 63093,
+      "newest": "2026-12-04"
     },
     "osu": {
       "name": "Ohio State University Police",
-      "count": 673,
-      "newest": "2026-12-04"
+      "count": 687,
+      "newest": "2026-12-06"
     }
   }
 }
