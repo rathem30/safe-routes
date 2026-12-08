@@ -90,6 +90,8 @@
 "CSA2026-03595":{"occurred":"2026-12-02T14:30:00.000Z","location":"Morrill Tower","offenses":"Disorderly Conduct _ insulting, taunting","disposition":"Closed"},
 "CSA2026-03596":{"occurred":"2026-10-04T23:59:00.000Z","location":"Statehouse Highline","offenses":"Gross Sexual Imposition _ suspect knowledge of substantial impairment","disposition":"Closed"},
 "CSA2026-03597":{"occurred":"2026-12-02T17:00:00.000Z","location":"Mack Hall","offenses":"Criminal Mischief _ move, deface, tamper, etc. property of another","disposition":"Closed"},
+"CSA2026-03613":{"occurred":"2026-11-05T13:57:00.000Z","location":"Statehouse Highline","offenses":"CSA Report: Motor Vehicle Theft","disposition":"Closed"},
+"CSA2026-03614":{"occurred":"2026-11-12T11:02:00.000Z","location":"Ohio State Primary Care Pataskala","offenses":"CSA Report: Rape","disposition":"Closed"},
 "EXT2026-02106":{"occurred":"2025-04-25T00:00:00.000Z","location":"Alpha Chi Omega","offenses":"Burglary","disposition":"Closed"},
 "EXT2026-02107":{"occurred":"2026-08-18T14:34:00.000Z","location":"Alpha Chi Omega","offenses":"Burglary","disposition":"Closed"},
 "EXT2026-02108":{"occurred":"2025-01-01T00:00:00.000Z","location":"Phi Kappa Psi Chapter House","offenses":"Burglary","disposition":"Closed"},
@@ -881,7 +883,7 @@
 "P2026-03402":{"occurred":"2026-11-18T18:45:00.000Z","location":"Emergency Department - OSU East","offenses":"Theft _ without consent","disposition":"Closed"},
 "P2026-03404":{"occurred":"2026-11-06T17:00:00.000Z","location":"Scarlet and Gray Lots","offenses":"Criminal Damaging/Endangering; Theft","disposition":"Closed"},
 "P2026-03405":{"occurred":"2026-11-10T07:20:00.000Z","location":"11th Ave Garage","offenses":"Criminal Damaging/Endangering","disposition":"Closed"},
-"P2026-03407":{"occurred":"2026-11-19T12:15:00.000Z","location":"Northwest Parking Garage","offenses":"Criminal Damaging/Endangering _ knowingly any means; Theft _ without consent","disposition":"Open - Pending Investigation"},
+"P2026-03407":{"occurred":"2026-11-19T12:15:00.000Z","location":"Northwest Parking Garage","offenses":"Criminal Damaging/Endangering _ knowingly any means; Theft _ without consent","disposition":"Closed"},
 "P2026-03408":{"occurred":"2026-11-19T20:40:00.000Z","location":"Baker Hall - East","offenses":"Theft of mail.","disposition":"Open - Arrest"},
 "P2026-03409":{"occurred":"2026-11-19T20:59:00.000Z","location":"Wexner Medical Center","offenses":"CSA Report: Fondling","disposition":"Closed"},
 "P2026-03410":{"occurred":"2026-11-19T22:06:00.000Z","location":"Blackwell Inn","offenses":"Possession of Drugs _ schedule I or II substance","disposition":"Closed"},
@@ -937,7 +939,7 @@
 "P2026-03484":{"occurred":"2026-11-11T20:44:00.000Z","location":"Traditions at Scott","offenses":"Theft _ without consent","disposition":"Open - Arrest"},
 "P2026-03485":{"occurred":"2026-11-28T14:01:00.000Z","location":"Gerlach Hall","offenses":"Prohibitions; Disorderly Conduct (CCC) - Intox, risk of harm; Offenses Involving Underage Persons _ underage consume beer intoxicating liquor","disposition":"Closed"},
 "P2026-03486":{"occurred":"2026-11-28T12:00:00.000Z","location":"Morrill Tower- Bike Rack","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"},
-"P2026-03487":{"occurred":"2026-11-28T17:40:00.000Z","location":"Sisson Lot","offenses":"Assault _ knowingly harm victim; Domestic Violence (CCC) Knowingly Intimate Partner; Marijuana Drug Paraphernalia _ use or possess; Transportation of Marijuana","disposition":"Open - Arrest"},
+"P2026-03487":{"occurred":"2026-11-28T17:40:00.000Z","location":"Sisson Lot","offenses":"Possession of Drugs _ marijuana; Assault _ knowingly harm victim; Domestic Violence (CCC) Knowingly Intimate Partner; Marijuana Drug Paraphernalia _ use or possess; Transportation of Marijuana","disposition":"Open - Arrest"},
 "P2026-03489":{"occurred":"2026-11-28T18:49:00.000Z","location":"Intersection of Neil Ave and W 12th Ave","offenses":"Disorderly Conduct (CCC) - Intox, risk of harm","disposition":"Open - Arrest"},
 "P2026-03492":{"occurred":"2026-11-29T00:52:00.000Z","location":"Postle Hall","offenses":"Offenses Involving Underage Persons _ underage consume beer intoxicating liquor","disposition":"Closed"},
 "P2026-03493":{"occurred":"2026-11-29T01:52:00.000Z","location":"Ohio Union","offenses":"Disorderly Conduct (CCC) - Intox, risk of harm","disposition":"Open - Arrest"},
@@ -1012,5 +1014,10 @@
 "P2026-03592":{"occurred":"2026-12-06T12:00:00.000Z","location":"Gateway Garage","offenses":"Criminal Damaging/Endangering _ knowingly any means","disposition":"Closed"},
 "P2026-03593":{"occurred":"2026-12-06T13:39:00.000Z","location":"Gateway Complex","offenses":"Disorderly Conduct _ intoxicated annoy or alarm","disposition":"Closed"},
 "P2026-03594":{"occurred":"2026-12-07T08:10:00.000Z","location":"Emergency Department - OSU Main","offenses":"Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
-"P2026-03598":{"occurred":"2026-12-01T12:00:00.000Z","location":"Off Campus","offenses":"Telecommunications Harassment _ anonymous, harassing, etc.","disposition":"Closed"}
+"P2026-03598":{"occurred":"2026-12-01T12:00:00.000Z","location":"Off Campus","offenses":"Telecommunications Harassment _ anonymous, harassing, etc.","disposition":"Closed"},
+"P2026-03602":{"occurred":"2026-12-07T16:50:00.000Z","location":"Harding Hospital","offenses":"Assault _ knowingly harm victim","disposition":"Closed"},
+"P2026-03604":{"occurred":"2026-12-07T21:55:00.000Z","location":"Emergency Department - OSU Main","offenses":"Disorderly Conduct (CCC) Engage in fighting; Public Indecency _ engage in sex act; Assault _ knowingly harm victim - 3 counts","disposition":"Open - Pending Investigation"},
+"P2026-03607":{"occurred":"2026-12-08T02:03:00.000Z","location":"Halloran House","offenses":"Public Indecency _ engage in sex act","disposition":"Closed"},
+"P2026-03609":{"occurred":"2026-12-06T14:30:00.000Z","location":"Harding Hospital","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"},
+"P2026-03617":{"occurred":"2026-12-08T14:05:00.000Z","location":"Ohio Union","offenses":"Criminal Trespass (CCC)","disposition":"Open - Arrest"}
 }
