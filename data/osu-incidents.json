@@ -738,7 +738,7 @@
 "P2026-03130":{"occurred":"2026-10-29T08:20:00.000Z","location":"OSU East Hospital","offenses":"Criminal Trespass (CCC)","disposition":"Open - Arrest"},
 "P2026-03131":{"occurred":"2026-10-28T21:00:00.000Z","location":"Harding Hospital","offenses":"CSA Report: Rape","disposition":"CSA Victim Declined to Make Report"},
 "P2026-03135":{"occurred":"2026-10-29T11:27:00.000Z","location":"Schumaker Complex","offenses":"Extortion","disposition":"Closed"},
-"P2026-03138":{"occurred":"2026-10-29T07:32:00.000Z","location":"Carmack Lot 3","offenses":"Theft _ without consent","disposition":"Closed"},
+"P2026-03138":{"occurred":"2026-10-29T07:32:00.000Z","location":"Carmack Lot 3","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"},
 "P2026-03140":{"occurred":"2026-10-28T12:38:00.000Z","location":"SafeAuto Garage","offenses":"Criminal Damaging/Endangering _ knowingly any means; Theft _ without consent","disposition":"Open - Pending Investigation"},
 "P2026-03141":{"occurred":"2026-08-29T00:00:00.000Z","location":"University Hospital","offenses":"Theft _ deception","disposition":"Open - Pending Investigation"},
 "P2026-03142":{"occurred":"2026-10-28T17:30:00.000Z","location":"9th Ave East Garage","offenses":"Theft _ without consent; Criminal Damaging/Endangering _ knowingly any means","disposition":"Open - Pending Investigation"},
@@ -891,7 +891,7 @@
 "P2026-03402":{"occurred":"2026-11-18T18:45:00.000Z","location":"Emergency Department - OSU East","offenses":"Theft _ without consent","disposition":"Closed"},
 "P2026-03404":{"occurred":"2026-11-06T17:00:00.000Z","location":"Scarlet and Gray Lots","offenses":"Theft; Criminal Damaging/Endangering","disposition":"Closed"},
 "P2026-03405":{"occurred":"2026-11-10T07:20:00.000Z","location":"11th Ave Garage","offenses":"Criminal Damaging/Endangering","disposition":"Closed"},
-"P2026-03407":{"occurred":"2026-11-19T12:15:00.000Z","location":"Northwest Parking Garage","offenses":"Theft _ without consent; Criminal Damaging/Endangering _ knowingly any means","disposition":"Closed"},
+"P2026-03407":{"occurred":"2026-11-19T12:15:00.000Z","location":"Northwest Parking Garage","offenses":"Criminal Damaging/Endangering _ knowingly any means; Theft _ without consent","disposition":"Closed"},
 "P2026-03408":{"occurred":"2026-11-19T20:40:00.000Z","location":"Baker Hall - East","offenses":"Theft of mail.","disposition":"Open - Arrest"},
 "P2026-03409":{"occurred":"2026-11-19T20:59:00.000Z","location":"Wexner Medical Center","offenses":"CSA Report: Fondling","disposition":"Closed"},
 "P2026-03410":{"occurred":"2026-11-19T22:06:00.000Z","location":"Blackwell Inn","offenses":"Possession of Drugs _ schedule I or II substance","disposition":"Closed"},
@@ -1048,8 +1048,12 @@
 "P2026-03675":{"occurred":"2026-12-13T19:29:00.000Z","location":"Emergency Department - OSU Main","offenses":"Disorderly Conduct (CCC) Unreasonable","disposition":"Open - Pending Investigation"},
 "P2026-03676":{"occurred":"2026-12-12T11:00:00.000Z","location":"Raney House","offenses":"Burglary _ trespass in occupied structure, separately secured structure, or separately occupied portion of an occupied structure when another person is present, with purpose to commit any criminal offense.","disposition":"Open - Pending Investigation"},
 "P2026-03677":{"occurred":"2026-12-13T10:51:00.000Z","location":"OSU East","offenses":"Public Indecency _ engage in sex act","disposition":"Closed"},
-"P2026-03680":{"occurred":"2026-12-14T04:11:00.000Z","location":"High St and 12th Ave","offenses":"Illegal Use or Possession of Drug Paraphernalia; Obstructing Official Business; Receiving Stolen Property","disposition":"Open - Pending Investigation"},
+"P2026-03680":{"occurred":"2026-12-14T04:11:00.000Z","location":"High St and 12th Ave","offenses":"Receiving Stolen Property; Obstructing Official Business; Illegal Use or Possession of Drug Paraphernalia","disposition":"Open - Pending Investigation"},
 "P2026-03682":{"occurred":"2026-12-14T08:27:00.000Z","location":"Smith-Steeb Hall","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"},
 "P2026-03685":{"occurred":"2026-12-14T10:50:00.000Z","location":"Ohio Union","offenses":"Theft","disposition":"Closed"},
-"P2026-03686":{"occurred":"2026-12-13T17:00:00.000Z","location":"James Cancer Hospital","offenses":"Assault _ knowingly harm victim","disposition":"Open - Pending Investigation"}
+"P2026-03686":{"occurred":"2026-12-13T17:00:00.000Z","location":"James Cancer Hospital","offenses":"Assault _ knowingly harm victim","disposition":"Closed"},
+"P2026-03688":{"occurred":"2026-12-14T15:18:00.000Z","location":"OSU East Tower","offenses":"Possession of Drugs _ schedule I or II substance","disposition":"Closed"},
+"P2026-03690":{"occurred":"2026-12-14T23:04:00.000Z","location":"Blackburn House","offenses":"Theft of mail.","disposition":"Open - Arrest"},
+"P2026-03691":{"occurred":"2026-12-15T08:00:00.000Z","location":"Emergency Department - OSU Main","offenses":"Possession of Drugs _ schedule I or II substance","disposition":"Closed"},
+"P2026-03693":{"occurred":"2026-12-15T12:30:00.000Z","location":"Campus Parc","offenses":"Telecommunications Harassment _ anonymous, harassing, etc.","disposition":"Open - Pending Investigation"}
 }
