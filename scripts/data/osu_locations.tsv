@@ -20,6 +20,7 @@ Location	Latitude	Longitude
 41 W 11TH AVE	39.99547	-83.0101071
 57 W 11TH AVE	39.9952666	-83.0090551
 630 Ackerman Road	40.0184597	-83.0305383
+700 Ackerman Road	40.0184	-83.029166
 9th Ave East Garage	39.9929121	-83.0155821
 9th Ave West Garage	39.9926153	-83.0166769
 9th Ave. East Garage	39.9929121	-83.0155821
@@ -213,6 +214,7 @@ McDonald's (High St)	40.0253485	-83.0146217
 McPherson Chemical Laboratory	40.0025395	-83.0123778
 McPherson Laboratory	40.0025395	-83.0123778
 Medical Center - University Hospital Tower	39.9948571	-83.0198739
+Medical District - Main ED		
 Mendoza House	40.0043076	-83.0141951
 Mendoza House Bike Rack	40.0043076	-83.0141951
 Mershon Auditorium	40.0005152	-83.008963
@@ -229,6 +231,7 @@ Morrill Tower- Bike Rack	40.0000688	-83.0218799
 Morrill TowerMorrill Tower	40.0000688	-83.0218799
 Morrison Tower	39.9959162	-83.012907
 N High St / E 11th Ave	39.9948321	-83.0065873
+N High St / E 12th Ave	39.9969449	-83.0085552
 N High St & W 15th Ave		
 N High St & W Woodruff Ave	40.003615	-83.0086728
 N High St and E 16th Ave		
@@ -274,6 +277,7 @@ Ohio Union South Loop
 Ohio Union West Plaza		
 Optometry clinic	39.9953768	-83.0140897
 OSU Campus	39.993948	-83.006049
+OSU Carepoint East	39.9790928	-82.9628963
 OSU COLUMBUS CAMPUS	39.993948	-83.006049
 OSU East	39.9790928	-82.9628963
 OSU East Bistro Cafe		
