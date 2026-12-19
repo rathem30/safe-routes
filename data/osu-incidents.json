@@ -981,7 +981,7 @@
 "P2026-03533":{"occurred":"2026-12-02T15:42:00.000Z","location":"Barnes and Noble","offenses":"Criminal Trespass (CCC)","disposition":"Closed"},
 "P2026-03537":{"occurred":"2026-12-02T21:56:00.000Z","location":"Ohio Union South Garage","offenses":"Criminal Trespass (CCC)","disposition":"Closed"},
 "P2026-03542":{"occurred":"2026-12-03T12:00:00.000Z","location":"Blankenship Hall","offenses":"Telecommunications Harassment _ anonymous, harassing, etc.","disposition":"Open - Arrest"},
-"P2026-03543":{"occurred":"2026-11-24T09:05:00.000Z","location":"Neil Building","offenses":"Theft of mail.","disposition":"Closed"},
+"P2026-03543":{"occurred":"2026-11-24T09:05:00.000Z","location":"Neil Building","offenses":"Theft of mail. - 2 counts","disposition":"Open - Arrest"},
 "P2026-03544":{"occurred":"2026-11-23T14:30:00.000Z","location":"Smith-Steeb","offenses":"Theft of mail.","disposition":"Open - Pending Investigation"},
 "P2026-03545":{"occurred":"2026-11-28T18:00:00.000Z","location":"Unknown Campus Location","offenses":"CSA Report: Rape","disposition":"CSA Victim Declined to Make Report"},
 "P2026-03546":{"occurred":"2026-11-20T08:00:00.000Z","location":"Arps Hall","offenses":"Criminal Trespass (CCC)","disposition":"Closed"},
@@ -1065,5 +1065,13 @@
 "P2026-03705":{"occurred":"2026-12-17T01:33:00.000Z","location":"17th Ave/ N High Street","offenses":"Driving While Under the Influence of Alcohol and/or Drugs; Fail To File For Annual Reg.; Operating a motor vehicle without a valid license; No Tail Lights/License Plate Light","disposition":"Open - Arrest"},
 "P2026-03706":{"occurred":"2026-12-17T04:12:00.000Z","location":"Emergency Department - OSU Main","offenses":"Aggravated Menacing","disposition":"Open - Arrest"},
 "P2026-03707":{"occurred":"2026-12-17T10:17:00.000Z","location":"Schottentein Center","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"},
-"P2026-03711":{"occurred":"2026-09-08T13:06:00.000Z","location":"Blakenship Hall","offenses":"Menacing by Stalking _ knowingly cause to believe physical harm or cause mental distress","disposition":"Open - Pending Investigation"}
+"P2026-03711":{"occurred":"2026-09-08T13:06:00.000Z","location":"Blakenship Hall","offenses":"Menacing by Stalking _ knowingly cause to believe physical harm or cause mental distress","disposition":"Open - Pending Investigation"},
+"P2026-03714":{"occurred":"2026-12-17T15:43:00.000Z","location":"Mount Hall","offenses":"Telecommunications Harassment _ anonymous, harassing, etc.","disposition":"Closed"},
+"P2026-03715":{"occurred":"2026-12-17T16:01:00.000Z","location":"N. Pearl St at E. 11th Ave","offenses":"Warrant Arrest; Possession of Drugs _ cocaine","disposition":"Closed - Arrest"},
+"P2026-03716":{"occurred":"2026-12-17T07:10:00.000Z","location":"Converse Hall parking lot","offenses":"Criminal Damaging/Endangering _ knowingly any means","disposition":"Closed"},
+"P2026-03719":{"occurred":"2026-12-17T18:27:00.000Z","location":"Emergency Department - OSU East","offenses":"Receiving Stolen Property - 3 counts","disposition":"Open - Pending Investigation"},
+"P2026-03721":{"occurred":"2026-12-17T18:01:00.000Z","location":"Thomas Rardin Family Practice","offenses":"Theft _ without consent","disposition":"Unfounded"},
+"P2026-03722":{"occurred":"2026-12-17T21:45:00.000Z","location":"Emergency Department - OSU Main","offenses":"Possession of Drugs _ schedule I or II substance","disposition":"Closed"},
+"P2026-03724":{"occurred":"2026-12-12T08:00:00.000Z","location":"Columbus Campus","offenses":"Telecommunications Fraud","disposition":"Closed"},
+"P2026-03726":{"occurred":"2026-12-17T11:00:00.000Z","location":"Maintenace Building","offenses":"Theft _ without consent","disposition":"Open - Pending Investigation"}
 }
