@@ -1034,7 +1034,7 @@
 "P2026-03616":{"occurred":"2026-12-07T12:00:00.000Z","location":"Smith-Steeb","offenses":"Theft _ without consent","disposition":"Unfounded"},
 "P2026-03617":{"occurred":"2026-12-08T14:05:00.000Z","location":"Ohio Union","offenses":"Criminal Trespass (CCC)","disposition":"Open - Arrest"},
 "P2026-03618":{"occurred":"2026-11-04T00:00:00.000Z","location":"Scott House","offenses":"Theft _ without consent","disposition":"Closed"},
-"P2026-03620":{"occurred":"2026-12-08T14:00:00.000Z","location":"Catfish Biff's","offenses":"Complicity _ aid/abet another; Complicity _ aid/abet another; Complicity _ aid/abet another; Theft _ without consent; Theft _ without consent; Having Weapons While Under Disability_ fugitive from justice; Theft _ without consent","disposition":"Open - Pending Investigation"},
+"P2026-03620":{"occurred":"2026-12-08T14:00:00.000Z","location":"Catfish Biff's","offenses":"Theft _ without consent; Having Weapons While Under Disability_ fugitive from justice; Theft _ without consent; Theft _ without consent; Complicity _ aid/abet another; Complicity _ aid/abet another; Complicity _ aid/abet another","disposition":"Open - Pending Investigation"},
 "P2026-03624":{"occurred":"2026-12-03T16:15:00.000Z","location":"15th Ave and N Pearl St","offenses":"Abusing Harmful Intoxicants","disposition":"Closed"},
 "P2026-03625":{"occurred":"2026-12-09T10:10:00.000Z","location":"OSU East Hospital","offenses":"Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
 "P2026-03632":{"occurred":"2026-12-09T17:03:00.000Z","location":"Emergency Department - OSU Main","offenses":"Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
@@ -1092,5 +1092,8 @@
 "P2026-03752":{"occurred":"2026-12-22T00:41:00.000Z","location":"Nosker House","offenses":"Criminal Trespass (CCC)","disposition":"Closed"},
 "P2026-03753":{"occurred":"2026-12-21T15:00:00.000Z","location":"Harding Hospital","offenses":"Rape _ Force, threat of","disposition":"Open - Pending Investigation"},
 "P2026-03759":{"occurred":"2026-12-08T16:56:00.000Z","location":"University Square North","offenses":"Graffitism (CCC)","disposition":"Closed"},
-"P2026-03760":{"occurred":"2026-12-22T18:41:00.000Z","location":"Emergency Department - OSU East","offenses":"Assault on Medical Staff - 2 counts","disposition":"Open - Pending Investigation"}
+"P2026-03760":{"occurred":"2026-12-22T18:41:00.000Z","location":"Emergency Department - OSU East","offenses":"Assault on Medical Staff - 2 counts","disposition":"Open - Pending Investigation"},
+"P2026-03762":{"occurred":"2026-12-23T17:17:00.000Z","location":"Emergency Department - OSU Main","offenses":"Possession of Drugs _ cocaine; Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
+"P2026-03765":{"occurred":"2026-12-23T23:18:00.000Z","location":"Tuttle Park PL/ Lane Ave","offenses":"Fictitious Registration; No Tail Lights/License Plate Light; Operating a motor vehicle without a valid license; Open Liquor Container _ operator or passenger of motor vehicle","disposition":"Open - Arrest"},
+"P2026-03766":{"occurred":"2026-12-24T05:50:00.000Z","location":"Emergency Department - OSU Main","offenses":"Criminal Trespass (CCC)","disposition":"Closed"}
 }
