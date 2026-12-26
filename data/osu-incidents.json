@@ -1034,7 +1034,7 @@
 "P2026-03616":{"occurred":"2026-12-07T12:00:00.000Z","location":"Smith-Steeb","offenses":"Theft _ without consent","disposition":"Unfounded"},
 "P2026-03617":{"occurred":"2026-12-08T14:05:00.000Z","location":"Ohio Union","offenses":"Criminal Trespass (CCC)","disposition":"Open - Arrest"},
 "P2026-03618":{"occurred":"2026-11-04T00:00:00.000Z","location":"Scott House","offenses":"Theft _ without consent","disposition":"Closed"},
-"P2026-03620":{"occurred":"2026-12-08T14:00:00.000Z","location":"Catfish Biff's","offenses":"Theft _ without consent; Having Weapons While Under Disability_ fugitive from justice; Theft _ without consent; Theft _ without consent; Complicity _ aid/abet another; Complicity _ aid/abet another; Complicity _ aid/abet another","disposition":"Open - Pending Investigation"},
+"P2026-03620":{"occurred":"2026-12-08T14:00:00.000Z","location":"Catfish Biff's","offenses":"Complicity _ aid/abet another; Complicity _ aid/abet another; Complicity _ aid/abet another; Theft _ without consent; Theft _ without consent; Having Weapons While Under Disability_ fugitive from justice; Theft _ without consent","disposition":"Open - Pending Investigation"},
 "P2026-03624":{"occurred":"2026-12-03T16:15:00.000Z","location":"15th Ave and N Pearl St","offenses":"Abusing Harmful Intoxicants","disposition":"Closed"},
 "P2026-03625":{"occurred":"2026-12-09T10:10:00.000Z","location":"OSU East Hospital","offenses":"Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
 "P2026-03632":{"occurred":"2026-12-09T17:03:00.000Z","location":"Emergency Department - OSU Main","offenses":"Illegal Use or Possession of Drug Paraphernalia","disposition":"Closed"},
