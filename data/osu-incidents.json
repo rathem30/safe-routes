@@ -1121,5 +1121,10 @@
 "P2026-03802":{"occurred":"2026-12-30T21:23:00.000Z","location":"OSU East Hospital","offenses":"Theft _ without consent","disposition":"Closed"},
 "P2026-03803":{"occurred":"2026-12-30T23:37:00.000Z","location":"Hunter Ave and W 8th Ave","offenses":"Obstructing Official Business; Illegal Use or Possession of Drug Paraphernalia; Warrant Arrest - 2 counts","disposition":"Open - Arrest"},
 "P2026-03804":{"occurred":"2026-12-31T02:01:00.000Z","location":"Hughes Hall","offenses":"Criminal Trespass (CCC)","disposition":"Closed"},
-"P2026-03805":{"occurred":"2026-12-31T05:25:00.000Z","location":"Harding Hospital","offenses":"Disorderly Conduct (CCC) Engage in fighting; Assault on Medical Staff","disposition":"Closed"}
+"P2026-03805":{"occurred":"2026-12-31T05:25:00.000Z","location":"Harding Hospital","offenses":"Assault on Medical Staff; Disorderly Conduct (CCC) Engage in fighting","disposition":"Closed"},
+"P2026-03808":{"occurred":"2026-12-31T23:23:00.000Z","location":"Starbucks (High & 14th)","offenses":"Offenses Involving Underage Persons _ underage consume beer intoxicating liquor; Disorderly Conduct (CCC) - Intox, risk of harm; Prohibitions","disposition":"Open - Pending Investigation"},
+"P2026-03809":{"occurred":"2026-12-31T23:40:00.000Z","location":"Drinko Hall","offenses":"Disorderly Conduct (CCC) - Intox, risk of harm; Offenses Involving Underage Persons _ underage consume beer intoxicating liquor","disposition":"Open - Arrest"},
+"P2027-00001":{"occurred":"2027-01-01T01:10:00.000Z","location":"Ohio Union South Garage","offenses":"Offenses Involving Underage Persons _ underage consume beer intoxicating liquor; Open Containers (CCC); Open Liquor Container _ operator or passenger of motor vehicle; Prohibitions","disposition":"Open - Arrest"},
+"P2027-00002":{"occurred":"2027-01-01T02:12:00.000Z","location":"Ohio Union North Parking Garage","offenses":"Public urination/defecation (CCC); Obstructing Official Business; Prohibitions","disposition":"Open - Arrest"},
+"P2027-00004":{"occurred":"2027-01-01T13:05:00.000Z","location":"Emergency Department - OSU Main Hospital","offenses":"Possession of Drugs _ cocaine","disposition":"Closed"}
 }
